@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+
 import 'package:intern_task/core/list_screen/list_screen_controller.dart';
 import 'package:intern_task/widgets/custom_app_bar.dart';
 

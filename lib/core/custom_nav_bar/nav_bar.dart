@@ -1,17 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:intern_task/core/custom_nav_bar/nav_bar_controller.dart';
 import 'package:intern_task/core/list_screen/list_screen.dart';
-import 'package:intern_task/widgets/nav_bar_controller.dart';
 
-class BottomNav extends StatefulWidget {
-  const BottomNav({super.key});
+class BottomNav extends StatelessWidget {
+  BottomNav({super.key});
 
-  @override
-  // ignore: library_private_types_in_public_api
-  _BottomNavState createState() => _BottomNavState();
-}
-
-class _BottomNavState extends State<BottomNav> {
   final NavBarController controller = Get.put(NavBarController());
 
   final List<Widget> _screens = [
